@@ -11,19 +11,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-main: #07111e;
-      --bg-card: #0e1d30;
-      --bg-card-hover: #13263f;
-      --bg-glass: rgba(14, 29, 48, 0.85);
+      --bg-main: #060f1a;
+      --bg-card: #0d1c2e;
       --gold: #eab308;
       --gold-light: #fde047;
       --gold-dark: #ca8a04;
       --emerald: #10b981;
-      --emerald-dark: #059669;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
-      --border-subtle: rgba(234, 179, 8, 0.22);
-      --shadow-gold: 0 8px 25px rgba(234, 179, 8, 0.15);
+      --border-subtle: rgba(234, 179, 8, 0.25);
     }
 
     * {
@@ -40,8 +36,8 @@
     body {
       background-color: var(--bg-main);
       color: var(--text-main);
-      line-height: 1.6;
-      padding-bottom: 85px;
+      line-height: 1.65;
+      padding-bottom: 88px;
       overflow-x: hidden;
     }
 
@@ -50,10 +46,10 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(7, 17, 30, 0.92);
+      background: rgba(6, 15, 26, 0.95);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-subtle);
-      padding: 14px 18px;
+      padding: 12px 16px;
     }
 
     .nav-container {
@@ -62,7 +58,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
+      flex-wrap: wrap;
     }
 
     .brand {
@@ -71,50 +68,52 @@
       gap: 10px;
       text-decoration: none;
       color: var(--text-main);
+      min-width: 0;
     }
 
     .brand-icon {
       width: 40px;
       height: 40px;
-      background: linear-gradient(135deg, rgba(234, 179, 8, 0.2), rgba(234, 179, 8, 0.05));
+      flex-shrink: 0;
+      background: linear-gradient(135deg, rgba(234, 179, 8, 0.22), rgba(234, 179, 8, 0.05));
       border: 1px solid var(--gold);
       border-radius: 12px;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: var(--shadow-gold);
     }
 
     .brand-text h1 {
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       font-weight: 800;
-      color: var(--text-main);
-      line-height: 1.2;
+      line-height: 1.25;
+      white-space: nowrap;
     }
 
     .brand-text span {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       color: var(--gold);
       font-weight: 600;
+      display: block;
     }
 
     .location-badge {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 6px;
-      background: rgba(234, 179, 8, 0.12);
+      gap: 5px;
+      background: rgba(234, 179, 8, 0.14);
       border: 1px solid var(--border-subtle);
       color: var(--gold-light);
       padding: 6px 12px;
       border-radius: 20px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
+      flex-shrink: 0;
     }
 
-    /* Search Bar */
     .search-wrapper {
       max-width: 1100px;
-      margin: 12px auto 0;
+      margin: 10px auto 0;
       position: relative;
     }
 
@@ -123,159 +122,138 @@
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       border-radius: 14px;
-      padding: 11px 42px 11px 16px;
+      padding: 11px 40px 11px 14px;
       color: var(--text-main);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       outline: none;
-      transition: 0.25s;
     }
 
     .search-input:focus {
       border-color: var(--gold);
-      box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.15);
     }
 
     .search-icon {
       position: absolute;
-      right: 14px;
+      right: 13px;
       top: 50%;
       transform: translateY(-50%);
       color: var(--gold);
       pointer-events: none;
     }
 
-    /* Container */
     .container {
       max-width: 1100px;
       margin: 0 auto;
-      padding: 18px;
+      padding: 16px;
     }
 
     /* Hero Banner */
     .hero {
-      position: relative;
       border-radius: 22px;
-      overflow: hidden;
-      background: linear-gradient(145deg, #0d2137 0%, #07111e 65%, #16283d 100%);
+      background: radial-gradient(circle at 75% 20%, rgba(234, 179, 8, 0.18), transparent 55%),
+                  linear-gradient(145deg, #10253f 0%, #071220 70%, #152b47 100%);
       border: 1px solid var(--border-subtle);
-      padding: 26px 20px;
+      padding: 22px 18px;
       margin-bottom: 22px;
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
     }
 
     .hero-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 20px;
+      gap: 18px;
       align-items: center;
     }
 
     @media (min-width: 768px) {
       .hero-grid {
-        grid-template-columns: 1.2fr 0.8fr;
-        padding: 16px;
+        grid-template-columns: 1.15fr 0.85fr;
       }
     }
 
     .hero-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+      display: inline-block;
       background: rgba(16, 185, 129, 0.15);
       border: 1px solid rgba(16, 185, 129, 0.4);
       color: #6ee7b7;
       padding: 4px 12px;
       border-radius: 20px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .hero h2 {
-      font-size: 1.65rem;
+      font-size: 1.45rem;
       font-weight: 900;
-      line-height: 1.3;
+      line-height: 1.35;
       margin-bottom: 10px;
-      background: linear-gradient(to left, #ffffff, #fde047);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: var(--gold-light);
     }
 
     .hero p {
       color: var(--text-muted);
-      font-size: 0.92rem;
-      margin-bottom: 18px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
     }
 
-    /* Filter Tabs */
     .filter-tabs {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      background: rgba(7, 17, 30, 0.75);
+      background: rgba(6, 15, 26, 0.85);
       padding: 6px;
       border-radius: 14px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(234, 179, 8, 0.2);
     }
 
     .tab-btn {
       background: transparent;
       border: none;
-      color: var(--text-muted);
-      padding: 10px 8px;
+      color: var(--text-main);
+      padding: 10px 6px;
       border-radius: 10px;
-      font-weight: 700;
+      font-weight: 800;
       font-size: 0.88rem;
       cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      transition: 0.25s;
+      transition: 0.2s;
     }
 
     .tab-btn.active {
       background: linear-gradient(135deg, var(--gold), var(--gold-dark));
-      color: #07111e;
-      box-shadow: 0 4px 14px rgba(234, 179, 8, 0.35);
-    }
-
-    /* Hero Graphic Illustration */
-    .hero-art {
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      color: #060f1a;
     }
 
     .hero-art svg {
       width: 100%;
-      max-width: 310px;
+      max-width: 340px;
       height: auto;
-      filter: drop-shadow(0 12px 24px rgba(234, 179, 8, 0.18));
+      display: block;
+      margin: 0 auto;
     }
 
     /* Smart Calculator Card */
     .calc-card {
-      background: linear-gradient(135deg, #10233a 0%, #0b1829 100%);
+      background: linear-gradient(145deg, #10243d 0%, #0a1727 100%);
       border: 1px solid var(--gold);
       border-radius: 20px;
-      padding: 20px;
-      margin-bottom: 26px;
-      box-shadow: var(--shadow-gold);
+      padding: 18px;
+      margin-bottom: 24px;
     }
 
     .calc-header {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       margin-bottom: 16px;
     }
 
     .calc-title h3 {
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 800;
       color: var(--gold-light);
+      margin-bottom: 4px;
     }
 
     .calc-title p {
@@ -291,7 +269,7 @@
 
     @media (min-width: 768px) {
       .calc-controls {
-        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-columns: repeat(3, 1fr);
         align-items: end;
       }
     }
@@ -301,24 +279,18 @@
       font-size: 0.82rem;
       color: var(--text-muted);
       margin-bottom: 6px;
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .form-control {
       width: 100%;
-      background: #07111e;
-      border: 1px solid rgba(234, 179, 8, 0.3);
+      background: #060f1a;
+      border: 1px solid rgba(234, 179, 8, 0.35);
       color: var(--text-main);
       padding: 10px 12px;
       border-radius: 12px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       outline: none;
-    }
-
-    .range-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
     }
 
     input[type="range"] {
@@ -329,42 +301,46 @@
 
     .calc-result-box {
       margin-top: 16px;
-      background: rgba(16, 185, 129, 0.1);
-      border: 1px solid rgba(16, 185, 129, 0.35);
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.4);
       border-radius: 14px;
-      padding: 14px 16px;
+      padding: 14px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }
 
     .calc-price {
-      font-size: 1.35rem;
+      font-size: 1.25rem;
       font-weight: 900;
       color: #34d399;
+      display: block;
     }
 
-    /* Section Title */
+    /* Section Head */
     .section-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
     }
 
     .section-head h3 {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 8px;
     }
 
-    .section-head span {
+    .results-badge {
       font-size: 0.8rem;
-      color: var(--gold);
+      color: var(--gold-light);
+      background: rgba(234, 179, 8, 0.12);
+      border: 1px solid var(--border-subtle);
+      padding: 4px 10px;
+      border-radius: 12px;
       font-weight: 700;
     }
 
@@ -373,7 +349,7 @@
       display: grid;
       grid-template-columns: 1fr;
       gap: 16px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     @media (min-width: 640px) {
@@ -393,25 +369,18 @@
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 18px;
       overflow: hidden;
-      transition: 0.3s;
       display: flex;
       flex-direction: column;
     }
 
-    .prop-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--gold);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
-    }
-
     .prop-visual {
       position: relative;
-      height: 145px;
-      background: linear-gradient(135deg, #132c4a, #091626);
+      height: 150px;
+      background: radial-gradient(circle at center, rgba(234, 179, 8, 0.16), transparent 70%),
+                  linear-gradient(135deg, #163254, #091524);
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
     }
 
     .prop-badge {
@@ -430,7 +399,7 @@
       position: absolute;
       top: 10px;
       left: 10px;
-      background: rgba(7, 17, 30, 0.8);
+      background: rgba(6, 15, 26, 0.85);
       border: 1px solid var(--border-subtle);
       color: var(--gold-light);
       font-size: 0.72rem;
@@ -450,12 +419,11 @@
     .prop-title {
       font-size: 1.05rem;
       font-weight: 800;
-      margin-bottom: 4px;
-      color: var(--text-main);
+      margin-bottom: 5px;
     }
 
     .prop-loc {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
       margin-bottom: 12px;
     }
@@ -465,20 +433,20 @@
       align-items: center;
       justify-content: space-between;
       padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
-      margin-bottom: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 12px;
     }
 
     .prop-price {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       font-weight: 900;
       color: var(--gold-light);
     }
 
     .prop-area {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      background: rgba(255, 255, 255, 0.05);
+      font-size: 0.8rem;
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.07);
       padding: 3px 9px;
       border-radius: 8px;
       font-weight: 700;
@@ -494,22 +462,16 @@
       text-decoration: none;
       padding: 9px;
       border-radius: 10px;
-      font-size: 0.82rem;
-      font-weight: 700;
+      font-size: 0.84rem;
+      font-weight: 800;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      transition: 0.2s;
     }
 
     .btn-wa {
       background: var(--emerald);
       color: #041f15;
-    }
-
-    .btn-wa:hover {
-      background: #34d399;
     }
 
     .btn-call {
@@ -518,33 +480,39 @@
       color: var(--gold-light);
     }
 
-    .btn-call:hover {
-      background: rgba(234, 179, 8, 0.25);
-    }
-
-    /* Trust / Stats Banner */
-    .trust-banner {
-      background: linear-gradient(135deg, #0e1d30, #091322);
-      border: 1px solid var(--border-subtle);
-      border-radius: 20px;
-      padding: 22px 18px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
+    .empty-msg {
       text-align: center;
+      padding: 24px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-subtle);
+      border-radius: 16px;
+      color: var(--text-muted);
       margin-bottom: 24px;
     }
 
+    /* Trust Banner */
+    .trust-banner {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      padding: 20px 14px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
     .stat-item h4 {
-      font-size: 1.3rem;
+      font-size: 1.2rem;
       font-weight: 900;
       color: var(--gold);
     }
 
     .stat-item p {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--text-muted);
-      font-weight: 600;
+      font-weight: 700;
     }
 
     /* Bottom Mobile Nav */
@@ -553,12 +521,12 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(7, 17, 30, 0.96);
-      backdrop-filter: blur(14px);
+      background: rgba(6, 15, 26, 0.97);
+      backdrop-filter: blur(12px);
       border-top: 1px solid var(--border-subtle);
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      padding: 8px 6px;
+      padding: 8px 4px;
       z-index: 1000;
     }
 
@@ -568,10 +536,9 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 4px;
+      gap: 3px;
       font-size: 0.72rem;
       font-weight: 700;
-      transition: 0.2s;
     }
 
     .nav-item.active, .nav-item:hover {
@@ -590,8 +557,8 @@
     <div class="nav-container">
       <a href="#top" class="brand">
         <div class="brand-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#eab308" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#eab308" stroke-width="2.2">
+            <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/>
           </svg>
         </div>
         <div class="brand-text">
@@ -600,15 +567,12 @@
         </div>
       </a>
       <div class="location-badge">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
-        </svg>
         <span>المنصورة</span>
       </div>
     </div>
 
     <div class="search-wrapper">
-      <input type="text" id="searchInput" class="search-input" placeholder="ابحث عن حي الجامعة، كورنيش النيل، تقسيم طرطور، توريل..." onkeyup="filterProperties()" />
+      <input type="text" id="searchInput" class="search-input" placeholder="ابحث عن حي الجامعة، كورنيش النيل، تقسيم طرطور..." oninput="filterProperties()" />
       <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
         <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
       </svg>
@@ -622,61 +586,69 @@
       <div class="hero-grid">
         <div>
           <div class="hero-tag">✦ تحديث أسعار سوق المنصورة 2026</div>
-          <h2>ابحث عن عقارك المثالي في قلب المنصورة</h2>
-          <p>دليلك الشامل للشقق السكنية، الفلل، والأراضي في أرقى أحياء المنصورة بأدق تفاصيل الأسعار والتقييم الفوري.</p>
-          
-          <div class="filter-tabs">
-            <button class="tab-btn active" onclick="setCategory('all', this)">الكل</button>
-            <button class="tab-btn" onclick="setCategory('شراء', this)">شراء</button>
-            <button class="tab-btn" onclick="setCategory('تقسيط', this)">تقسيط</button>
+          <h2>ابحث عن عقارك المثالي في المنصورة</h2>
+          <p>دليلك الشامل للشقق والفلل والأراضي بأدق تفاصيل الأسعار والتقييم العقاري الفوري.</p>
+
+          <div class="filter-tabs" role="tablist">
+            <button type="button" class="tab-btn active" onclick="setCategory('all', this)">الكل</button>
+            <button type="button" class="tab-btn" onclick="setCategory('شراء', this)">شراء</button>
+            <button type="button" class="tab-btn" onclick="setCategory('تقسيط', this)">تقسيط</button>
           </div>
         </div>
 
-        <!-- Custom Architectural Vector Illustration -->
+        <!-- Enhanced Architectural Skyline SVG -->
         <div class="hero-art">
-          <svg viewBox="0 0 360 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
-              <linearGradient id="skyGlow" x1="180" y1="0" x2="180" y2="200" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#eab308" stop-opacity="0.28"/>
-                <stop offset="1" stop-color="#07111e" stop-opacity="0"/>
+              <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fde047"/>
+                <stop offset="100%" stop-color="#ca8a04"/>
               </linearGradient>
-              <linearGradient id="towerGold" x1="0" y1="0" x2="1" y2="1">
-                <stop stop-color="#fde047"/>
-                <stop offset="1" stop-color="#ca8a04"/>
+              <linearGradient id="towerGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1f426b"/>
+                <stop offset="100%" stop-color="#0b192c"/>
               </linearGradient>
-              <linearGradient id="nileWater" x1="0" y1="190" x2="360" y2="230" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#0ea5e9" stop-opacity="0.45"/>
-                <stop offset="1" stop-color="#0284c7" stop-opacity="0.15"/>
+              <linearGradient id="waterGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#0284c7" stop-opacity="0.6"/>
+                <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+                <stop offset="100%" stop-color="#0284c7" stop-opacity="0.6"/>
               </linearGradient>
             </defs>
-            <circle cx="180" cy="110" r="95" fill="url(#skyGlow)"/>
+
+            <!-- Back Skyline -->
+            <rect x="25" y="95" width="44" height="82" rx="5" fill="#122742" stroke="#eab308" stroke-opacity="0.3"/>
+            <rect x="285" y="88" width="48" height="89" rx="5" fill="#122742" stroke="#eab308" stroke-opacity="0.3"/>
+
             <!-- Left Building -->
-            <rect x="45" y="85" width="58" height="105" rx="6" fill="#132c4a" stroke="#eab308" stroke-opacity="0.45" stroke-width="1.5"/>
-            <rect x="57" y="100" width="12" height="14" rx="2" fill="#fde047" fill-opacity="0.7"/>
-            <rect x="77" y="100" width="12" height="14" rx="2" fill="#fde047" fill-opacity="0.35"/>
-            <rect x="57" y="124" width="12" height="14" rx="2" fill="#fde047" fill-opacity="0.4"/>
-            <rect x="77" y="124" width="12" height="14" rx="2" fill="#fde047" fill-opacity="0.8"/>
-            <rect x="57" y="148" width="12" height="14" rx="2" fill="#fde047" fill-opacity="0.6"/>
-            <rect x="77" y="148" width="12" height="14" rx="2" fill="#fde047" fill-opacity="0.3"/>
-            <!-- Center Main Luxury Tower -->
-            <rect x="122" y="38" width="84" height="152" rx="8" fill="#19375c" stroke="url(#towerGold)" stroke-width="2"/>
-            <polygon points="164,18 206,38 122,38" fill="url(#towerGold)"/>
-            <rect x="138" y="54" width="18" height="18" rx="3" fill="#fde047"/>
-            <rect x="172" y="54" width="18" height="18" rx="3" fill="#fde047" fill-opacity="0.6"/>
-            <rect x="138" y="82" width="18" height="18" rx="3" fill="#fde047" fill-opacity="0.5"/>
-            <rect x="172" y="82" width="18" height="18" rx="3" fill="#fde047"/>
-            <rect x="138" y="110" width="18" height="18" rx="3" fill="#fde047"/>
-            <rect x="172" y="110" width="18" height="18" rx="3" fill="#fde047" fill-opacity="0.7"/>
-            <rect x="138" y="138" width="18" height="18" rx="3" fill="#fde047" fill-opacity="0.6"/>
-            <rect x="172" y="138" width="18" height="18" rx="3" fill="#fde047"/>
-            <!-- Right Modern Villa/Building -->
-            <rect x="224" y="72" width="76" height="118" rx="6" fill="#0f2540" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.5"/>
-            <rect x="238" y="90" width="48" height="14" rx="3" fill="#34d399" fill-opacity="0.5"/>
-            <rect x="238" y="114" width="48" height="14" rx="3" fill="#34d399" fill-opacity="0.8"/>
-            <rect x="238" y="138" width="48" height="14" rx="3" fill="#34d399" fill-opacity="0.4"/>
-            <!-- Nile Corniche Line -->
-            <path d="M15 190H345" stroke="#eab308" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M20 202C90 195 150 212 220 202C270 195 310 206 340 200V226H20V202Z" fill="url(#nileWater)"/>
+            <rect x="58" y="72" width="66" height="105" rx="7" fill="url(#towerGrad)" stroke="url(#goldGrad)" stroke-width="1.5"/>
+            <rect x="70" y="86" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.85"/>
+            <rect x="94" y="86" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.45"/>
+            <rect x="70" y="110" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.45"/>
+            <rect x="94" y="110" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.85"/>
+            <rect x="70" y="134" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.7"/>
+            <rect x="94" y="134" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.4"/>
+
+            <!-- Main Luxury Center Tower -->
+            <rect x="134" y="32" width="90" height="145" rx="9" fill="url(#towerGrad)" stroke="url(#goldGrad)" stroke-width="2.2"/>
+            <polygon points="179,12 224,32 134,32" fill="url(#goldGrad)"/>
+            <rect x="150" y="48" width="20" height="18" rx="3" fill="#fde047"/>
+            <rect x="188" y="48" width="20" height="18" rx="3" fill="#fde047" fill-opacity="0.65"/>
+            <rect x="150" y="76" width="20" height="18" rx="3" fill="#fde047" fill-opacity="0.55"/>
+            <rect x="188" y="76" width="20" height="18" rx="3" fill="#fde047"/>
+            <rect x="150" y="104" width="20" height="18" rx="3" fill="#fde047"/>
+            <rect x="188" y="104" width="20" height="18" rx="3" fill="#fde047" fill-opacity="0.75"/>
+            <rect x="150" y="132" width="20" height="18" rx="3" fill="#fde047" fill-opacity="0.6"/>
+            <rect x="188" y="132" width="20" height="18" rx="3" fill="#fde047"/>
+
+            <!-- Right Emerald Accent Building -->
+            <rect x="234" y="64" width="70" height="113" rx="7" fill="url(#towerGrad)" stroke="#10b981" stroke-width="1.6"/>
+            <rect x="248" y="80" width="42" height="13" rx="3" fill="#34d399" fill-opacity="0.55"/>
+            <rect x="248" y="103" width="42" height="13" rx="3" fill="#34d399" fill-opacity="0.85"/>
+            <rect x="248" y="126" width="42" height="13" rx="3" fill="#34d399" fill-opacity="0.45"/>
+
+            <!-- Corniche & Nile -->
+            <line x1="12" y1="177" x2="348" y2="177" stroke="url(#goldGrad)" stroke-width="2.5"/>
+            <path d="M12 188C85 181 155 198 230 187C280 180 320 192 348 186V214H12V188Z" fill="url(#waterGrad)"/>
           </svg>
         </div>
       </div>
@@ -689,9 +661,6 @@
           <h3>حاسبة التقييم العقاري الذكية</h3>
           <p>احسب السعر التقديري الفوري للشقق والأراضي حسب المنطقة والمساحة في المنصورة</p>
         </div>
-        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#eab308" stroke-width="1.8">
-          <rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/>
-        </svg>
       </div>
 
       <div class="calc-controls">
@@ -700,4 +669,30 @@
           <select id="areaZone" class="form-control" onchange="calculatePrice()">
             <option value="28000">كورنيش النيل (متوسط 28,000 ج/م)</option>
             <option value="22000">توريل الجديدة (متوسط 22,000 ج/م)</option>
-            <option value="18500">حي الجامعة (مت
+            <option value="18500">حي الجامعة (متوسط 18,500 ج/م)</option>
+            <option value="14500">قناة السويس (متوسط 14,500 ج/م)</option>
+            <option value="9500">تقسيم طرطور / أراضي (متوسط 9,500 ج/م)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="finishType">مستوى التشطيب / النوع</label>
+          <select id="finishType" class="form-control" onchange="calculatePrice()">
+            <option value="1">نصف تشطيب / طوب أحمر</option>
+            <option value="1.18" selected>تشطيب سوبر لوكس</option>
+            <option value="1.32">الترا سوبر لوكس / واجهة بحري</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="sqmRange">المساحة المطلوبة: <strong id="sqmValue" style="color:#fde047;">150 م²</strong></label>
+          <input type="range" id="sqmRange" min="70" max="450" step="10" value="150" oninput="calculatePrice()" />
+        </div>
+      </div>
+
+      <div class="calc-result-box">
+        <div>
+          <span style="font-size:0.8rem; color:#94a3b8;">التقييم التقديري الإجمالي:</span>
+          <span class="calc-price" id="estimatedPrice">4,956,000 جنيه مصري</span>
+        </div>
+        <a href="https://wa.me/201095263594?text=مرحباً، أريد استشارة عقارية بخصوص تقييم عقار في المنصورة" target="_bl
