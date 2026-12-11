@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>دليل المنصورة العقاري | Mansoura Real Estate Guide 2026</title>
+  <meta name="description" content="دليل المنصورة العقاري الأول: اعرف سعر المتر المحدث في حي الجامعة، توريل، المشاية، قناة السويس، وطلخا. استخدم حاسبة تقييم العقارات وتصفح أفضل الفرص السكنية والتجارية." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
@@ -16,6 +17,8 @@
       font-family: 'Cairo', sans-serif;
     }
 
+    html { scroll-behavior: smooth; }
+
     body {
       background-color: #060f1a;
       color: #f8fafc;
@@ -25,15 +28,19 @@
 
     .container {
       width: 92%;
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
     }
 
     /* Header */
     header {
-      background: #091524;
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(6, 15, 26, 0.96);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid rgba(234, 179, 8, 0.3);
-      padding: 14px 0;
+      padding: 12px 0;
     }
 
     .nav {
@@ -44,50 +51,90 @@
       flex-wrap: wrap;
     }
 
-    .brand-ar {
-      display: block;
-      font-size: 1.25rem;
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(234, 179, 8, 0.25), rgba(234, 179, 8, 0.06));
+      border: 1px solid #eab308;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       font-weight: 900;
       color: #fde047;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .brand-ar {
+      display: block;
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: #fde047;
+      line-height: 1.2;
     }
 
     .brand-en {
       display: block;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: #eab308;
     }
 
     .top-wa {
-      background: #10b981;
+      background: linear-gradient(135deg, #10b981, #059669);
       color: #041f15;
       text-decoration: none;
-      padding: 8px 14px;
+      padding: 8px 15px;
       border-radius: 10px;
-      font-weight: 800;
+      font-weight: 900;
       font-size: 0.88rem;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.25);
     }
 
-    /* Hero */
+    /* Hero with Luxury Real Estate Photo Backdrop */
     .hero {
-      background: linear-gradient(145deg, #10253f 0%, #071220 100%);
-      padding: 36px 0 42px;
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(6, 15, 26, 0.76) 0%, rgba(6, 15, 26, 0.94) 100%),
+        url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      padding: 46px 0 54px;
       text-align: center;
-      border-bottom: 1px solid rgba(234, 179, 8, 0.25);
+      border-bottom: 1px solid rgba(234, 179, 8, 0.3);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(234, 179, 8, 0.16);
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      color: #fde047;
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 12px;
     }
 
     .hero h1 {
-      font-size: 1.65rem;
+      font-size: 1.75rem;
       font-weight: 900;
-      color: #fde047;
+      color: #ffffff;
       margin-bottom: 10px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
     }
 
     .hero p {
-      color: #cbd5e1;
+      color: #e2e8f0;
       max-width: 720px;
-      margin: 0 auto 20px;
-      font-size: 0.95rem;
+      margin: 0 auto 22px;
+      font-size: 0.96rem;
     }
 
     .filter-bar {
@@ -98,10 +145,10 @@
     }
 
     .f-btn {
-      background: #0d1c2e;
+      background: rgba(13, 28, 46, 0.92);
       color: #f8fafc;
-      border: 1px solid rgba(234, 179, 8, 0.35);
-      padding: 10px 20px;
+      border: 1px solid rgba(234, 179, 8, 0.4);
+      padding: 10px 22px;
       border-radius: 10px;
       font-size: 0.95rem;
       font-weight: 800;
@@ -109,25 +156,24 @@
     }
 
     .f-btn.active {
-      background: #eab308;
+      background: linear-gradient(135deg, #eab308, #ca8a04);
       color: #060f1a;
       border-color: #fde047;
     }
 
-    /* Calculator */
-    .box-section {
-      padding: 28px 0;
-    }
+    /* Sections */
+    .box-section { padding: 30px 0; }
 
     .card-box {
-      background: #0d1c2e;
-      border: 1px solid rgba(234, 179, 8, 0.35);
-      border-radius: 16px;
-      padding: 20px;
+      background: linear-gradient(145deg, #0f2239 0%, #091524 100%);
+      border: 1px solid rgba(234, 179, 8, 0.4);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
     }
 
     .card-box h2 {
-      font-size: 1.3rem;
+      font-size: 1.35rem;
       font-weight: 900;
       color: #fde047;
       margin-bottom: 6px;
@@ -157,7 +203,7 @@
 
     select, input[type="number"] {
       width: 100%;
-      padding: 10px 12px;
+      padding: 11px 12px;
       border-radius: 10px;
       border: 1px solid rgba(234, 179, 8, 0.35);
       background: #060f1a;
@@ -168,10 +214,10 @@
     .primary-btn {
       width: 100%;
       margin-top: 16px;
-      padding: 12px;
+      padding: 13px;
       border-radius: 10px;
       border: none;
-      background: #eab308;
+      background: linear-gradient(135deg, #eab308, #ca8a04);
       color: #060f1a;
       font-size: 1rem;
       font-weight: 900;
@@ -216,6 +262,134 @@
       font-size: 0.92rem;
     }
 
+    /* Offers Grid with Real Estate Photos */
+    .offers-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .offers-head h2 {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: #fde047;
+    }
+
+    .count-tag {
+      background: rgba(234, 179, 8, 0.15);
+      border: 1px solid rgba(234, 179, 8, 0.35);
+      color: #fde047;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+
+    .offers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .offer-card {
+      background: #0d1c2e;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .offer-media {
+      position: relative;
+      height: 185px;
+      background: linear-gradient(135deg, #163254, #091524);
+      overflow: hidden;
+    }
+
+    .offer-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .offer-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(6, 15, 26, 0.88);
+      border: 1px solid #eab308;
+      color: #fde047;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .offer-area-pill {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      background: rgba(16, 185, 129, 0.92);
+      color: #041f15;
+      padding: 2px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 900;
+    }
+
+    .offer-body {
+      padding: 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .offer-card h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+
+    .offer-card p {
+      color: #94a3b8;
+      font-size: 0.88rem;
+    }
+
+    .offer-price {
+      color: #34d399;
+      font-weight: 900;
+      font-size: 1.08rem;
+      margin-bottom: 10px;
+    }
+
+    .offer-link {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: rgba(234, 179, 8, 0.14);
+      border: 1px solid #eab308;
+      color: #fde047;
+      padding: 10px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    .offer-link:hover {
+      background: #eab308;
+      color: #060f1a;
+    }
+
     /* Table */
     .table-wrap {
       overflow-x: auto;
@@ -243,88 +417,28 @@
       font-weight: 800;
     }
 
-    /* Offers Grid */
-    .offers-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .offers-head h2 {
-      font-size: 1.35rem;
-      font-weight: 900;
-      color: #fde047;
-    }
-
-    .count-tag {
-      background: rgba(234, 179, 8, 0.15);
-      border: 1px solid rgba(234, 179, 8, 0.35);
-      color: #fde047;
-      padding: 4px 12px;
-      border-radius: 12px;
-      font-size: 0.85rem;
-      font-weight: 800;
-    }
-
-    .offers-grid {
+    /* Guide & Policy Box */
+    .info-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 16px;
     }
 
-    .offer-card {
+    .info-item {
       background: #0d1c2e;
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(234, 179, 8, 0.2);
       border-radius: 14px;
       padding: 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
     }
 
-    .offer-badge {
-      display: inline-block;
-      background: rgba(234, 179, 8, 0.16);
+    .info-item h3 {
       color: #fde047;
-      padding: 3px 10px;
-      border-radius: 8px;
-      font-size: 0.78rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-
-    .offer-card h3 {
-      font-size: 1.08rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .offer-card p {
-      color: #94a3b8;
-      font-size: 0.88rem;
-    }
-
-    .offer-price {
-      color: #34d399;
-      font-weight: 900;
       font-size: 1.05rem;
       margin-bottom: 8px;
     }
 
-    .offer-link {
-      display: block;
-      text-align: center;
-      text-decoration: none;
-      background: rgba(234, 179, 8, 0.14);
-      border: 1px solid #eab308;
-      color: #fde047;
-      padding: 9px;
-      border-radius: 10px;
-      font-weight: 800;
+    .info-item p {
+      color: #cbd5e1;
       font-size: 0.88rem;
     }
 
@@ -332,8 +446,8 @@
     footer {
       background: #040a12;
       border-top: 1px solid rgba(234, 179, 8, 0.3);
-      padding: 30px 0 24px;
-      margin-top: 30px;
+      padding: 32px 0 24px;
+      margin-top: 24px;
       color: #cbd5e1;
     }
 
@@ -371,10 +485,13 @@
 
 <header>
   <div class="container nav">
-    <div>
-      <span class="brand-ar">دليل المنصورة العقاري</span>
-      <span class="brand-en">Mansoura Real Estate Guide</span>
-    </div>
+    <a href="#" class="brand-wrap">
+      <div class="brand-logo">M</div>
+      <div>
+        <span class="brand-ar">دليل المنصورة العقاري</span>
+        <span class="brand-en">Mansoura Real Estate Guide</span>
+      </div>
+    </a>
     <a href="https://wa.me/201095263594?text=السلام عليكم، أريد استشارة عقارية في المنصورة" target="_blank" class="top-wa">
       واتساب: 01095263594
     </a>
@@ -383,6 +500,7 @@
 
 <section class="hero">
   <div class="container">
+    <div class="hero-badge">Mansoura Real Estate Guide • تحديث 2026</div>
     <h1>المرجع الأول لأسعار العقارات والفرص الاستثمارية في المنصورة</h1>
     <p>متوسط أسعار المتر في حي الجامعة، المشاية، توريل، قناة السويس، وطلخا مع حاسبة تقييم فورية وترشيح العقار المناسب.</p>
 
@@ -451,6 +569,131 @@
   </div>
 </section>
 
+<section class="box-section" id="listings">
+  <div class="container">
+    <div class="offers-head">
+      <h2>فرص عقارية مختارة بالصور في المنصورة</h2>
+      <span class="count-tag" id="countTag">عرض 6 عروض</span>
+    </div>
+
+    <div class="offers-grid">
+      <!-- Offer 1 -->
+      <div class="offer-card" data-mode="شراء">
+        <div class="offer-media">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="محل تجاري حي الجامعة المنصورة" onerror="this.style.display='none'" />
+          <span class="offer-badge">شراء • تجاري</span>
+          <span class="offer-area-pill">55 م²</span>
+        </div>
+        <div class="offer-body">
+          <div>
+            <h3>محل تجاري ناصية يصلح صيدلية - حي الجامعة</h3>
+            <p>مساحة 55 متر، واجهة مميزة على شارع حيوي قريب من بوابة الجامعة، عدادات كاملة.</p>
+          </div>
+          <div>
+            <div class="offer-price">السعر: يُحدد عند المعاينة</div>
+            <a href="https://wa.me/201095263594?text=استفسار عن المحل التجاري ناصية يصلح صيدلية - حي الجامعة" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 2 -->
+      <div class="offer-card" data-mode="تقسيط">
+        <div class="offer-media">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" alt="شقة سوبر لوكس توريل الجديدة المنصورة" onerror="this.style.display='none'" />
+          <span class="offer-badge">تقسيط • سكني</span>
+          <span class="offer-area-pill">155 م²</span>
+        </div>
+        <div class="offer-body">
+          <div>
+            <h3>شقة 155 متر سوبر لوكس - توريل الجديدة</h3>
+            <p>3 غرف نوم، ريسبشن 3 قطع، الدور الخامس، أسانسير حديث، حصة في الأرض.</p>
+          </div>
+          <div>
+            <div class="offer-price">السعر: 3,850,000 ج.م</div>
+            <a href="https://wa.me/201095263594?text=استفسار عن شقة 155 متر سوبر لوكس - توريل الجديدة" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 3 -->
+      <div class="offer-card" data-mode="شراء تقسيط">
+        <div class="offer-media">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="مقر عيادة شارع جيهان المنصورة" onerror="this.style.display='none'" />
+          <span class="offer-badge">شراء / تقسيط • إداري</span>
+          <span class="offer-area-pill">90 م²</span>
+        </div>
+        <div class="offer-body">
+          <div>
+            <h3>مقر عيادة 90 متر - شارع جيهان</h3>
+            <p>برج طبي مرخص بالكامل، تشطيب جاهز للاستلام الفوري، موقع يخدم آلاف المرضى يومياً.</p>
+          </div>
+          <div>
+            <div class="offer-price">السعر: 2,900,000 ج.م</div>
+            <a href="https://wa.me/201095263594?text=استفسار عن مقر عيادة 90 متر - شارع جيهان" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 4 -->
+      <div class="offer-card" data-mode="شراء">
+        <div class="offer-media">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="شقة فاخرة المشاية السفلية المنصورة" onerror="this.style.display='none'" />
+          <span class="offer-badge">شراء • سكني فاخر</span>
+          <span class="offer-area-pill">180 م²</span>
+        </div>
+        <div class="offer-body">
+          <div>
+            <h3>شقة الترا لوكس - المشاية السفلية</h3>
+            <p>فيو مفتوح قريب من النيل، تشطيب فندقي، أمن وحراسة 24 ساعة، عدادات كاملة.</p>
+          </div>
+          <div>
+            <div class="offer-price">السعر: 5,600,000 ج.م</div>
+            <a href="https://wa.me/201095263594?text=استفسار عن شقة المشاية السفلية 180 متر" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 5 -->
+      <div class="offer-card" data-mode="تقسيط">
+        <div class="offer-media">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80" alt="شقة تقسيط قناة السويس المنصورة" onerror="this.style.display='none'" />
+          <span class="offer-badge">تقسيط • سكني</span>
+          <span class="offer-area-pill">135 م²</span>
+        </div>
+        <div class="offer-body">
+          <div>
+            <h3>شقة استلام قريب بالتقسيط - شارع قناة السويس</h3>
+            <p>مقدم 40% والباقي أقساط مريحة، موقع مركزي قريب من كافة الخدمات والمواصلات.</p>
+          </div>
+          <div>
+            <div class="offer-price">السعر: 3,250,000 ج.م</div>
+            <a href="https://wa.me/201095263594?text=استفسار عن شقة تقسيط قناة السويس 135 متر" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 6 -->
+      <div class="offer-card" data-mode="شراء تقسيط">
+        <div class="offer-media">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="شقة سكنية في طلخا المنصورة" onerror="this.style.display='none'" />
+          <span class="offer-badge">شراء / تقسيط • طلخا</span>
+          <span class="offer-area-pill">125 م²</span>
+        </div>
+        <div class="offer-body">
+          <div>
+            <h3>شقة حديثة ببرج سكني - تقسيمات طلخا</h3>
+            <p>خطوات من كوبري طلخا والمنصورة، واجهة بحري، مدخل رخام وأسانسير حديث.</p>
+          </div>
+          <div>
+            <div class="offer-price">السعر: 2,150,000 ج.م</div>
+            <a href="https://wa.me/201095263594?text=استفسار عن شقة تقسيمات طلخا 125 متر" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="box-section" id="prices">
   <div class="container">
     <div class="offers-head">
@@ -503,48 +746,20 @@
   </div>
 </section>
 
-<section class="box-section" id="listings">
+<section class="box-section" id="about-policy">
   <div class="container">
-    <div class="offers-head">
-      <h2>فرص عقارية مختارة في المنصورة</h2>
-      <span class="count-tag" id="countTag">عرض 3 عروض</span>
-    </div>
-
-    <div class="offers-grid">
-      <div class="offer-card" data-mode="شراء">
-        <div>
-          <span class="offer-badge">شراء • تجاري</span>
-          <h3>محل تجاري ناصية يصلح صيدلية - حي الجامعة</h3>
-          <p>مساحة 55 متر، واجهة مميزة على شارع حيوي قريب من بوابة الجامعة، عدادات كاملة.</p>
-        </div>
-        <div>
-          <div class="offer-price">السعر: يُحدد عند المعاينة</div>
-          <a href="https://wa.me/201095263594?text=استفسار عن المحل التجاري ناصية يصلح صيدلية - حي الجامعة" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
-        </div>
+    <div class="info-grid">
+      <div class="info-item">
+        <h3>عن دليل المنصورة العقاري</h3>
+        <p>منصة متخصصة في رصد متوسطات أسعار المتر السكني والتجاري والإداري في أحياء المنصورة وطلخا، وتوفير أدوات تقييم مجانية لمساعدة البائع والمشتري على اتخاذ قرار سليم.</p>
       </div>
-
-      <div class="offer-card" data-mode="تقسيط">
-        <div>
-          <span class="offer-badge">تقسيط • سكني</span>
-          <h3>شقة 155 متر سوبر لوكس - توريل الجديدة</h3>
-          <p>3 غرف نوم، ريسبشن 3 قطع، الدور الخامس، أسانسير حديث، حصة في الأرض.</p>
-        </div>
-        <div>
-          <div class="offer-price">السعر: 3,850,000 ج.م</div>
-          <a href="https://wa.me/201095263594?text=استفسار عن شقة 155 متر سوبر لوكس - توريل الجديدة" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
-        </div>
+      <div class="info-item">
+        <h3>نصائح قبل الشراء أو التقسيط</h3>
+        <p>تأكد دائماً من تسلسل الملكية، وجود عدادات رسمية أو مقايسات معتمدة، نسبة التحميل، ووضوح جدول الأقساط وموعد الاستلام في العقد قبل سداد أي مقدم.</p>
       </div>
-
-      <div class="offer-card" data-mode="شراء تقسيط">
-        <div>
-          <span class="offer-badge">شراء / تقسيط • إداري</span>
-          <h3>مقر عيادة 90 متر - شارع جيهان</h3>
-          <p>برج طبي مرخص بالكامل، تشطيب جاهز للاستلام الفوري، موقع يخدم آلاف المرضى يومياً.</p>
-        </div>
-        <div>
-          <div class="offer-price">السعر: 2,900,000 ج.م</div>
-          <a href="https://wa.me/201095263594?text=استفسار عن مقر عيادة 90 متر - شارع جيهان" target="_blank" class="offer-link">استفسر الآن (01095263594)</a>
-        </div>
+      <div class="info-item">
+        <h3>سياسة الخصوصية والاستخدام</h3>
+        <p>الأسعار المعروضة بالحاسبة استرشادية بناءً على متوسطات السوق لعام 2026 وتخضع للمعاينة الفعلية. لا نجمع بيانات شخصية تلقائياً، ويتم التواصل فقط بناءً على رغبتك عبر واتساب.</p>
       </div>
     </div>
   </div>
@@ -571,9 +786,12 @@
 
 <script>
   var offersList = [
+    { title: 'شقة حديثة ببرج سكني - تقسيمات طلخا', price: 2150000, priceText: '2,150,000 ج.م' },
     { title: 'مقر عيادة 90 متر - شارع جيهان', price: 2900000, priceText: '2,900,000 ج.م' },
+    { title: 'شقة استلام قريب بالتقسيط - شارع قناة السويس', price: 3250000, priceText: '3,250,000 ج.م' },
     { title: 'شقة 155 متر سوبر لوكس - توريل الجديدة', price: 3850000, priceText: '3,850,000 ج.م' },
-    { title: 'محل تجاري ناصية يصلح صيدلية - حي الجامعة', price: 4500000, priceText: 'يُحدد عند المعاينة' }
+    { title: 'محل تجاري ناصية يصلح صيدلية - حي الجامعة', price: 4500000, priceText: 'يُحدد عند المعاينة' },
+    { title: 'شقة الترا لوكس - المشاية السفلية', price: 5600000, priceText: '5,600,000 ج.م' }
   ];
 
   function filterOffers(mode) {
