@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل المنصورة العقاري | أسعار المتر وشقق ومحلات للبيع في المنصورة 2026</title>
+    <meta name="description" content="دليل المنصورة العقاري الأول: اعرف سعر المتر المحدث في حي الجامعة، توريل، المشاية، قناة السويس، وطلخا. استخدم حاسبة تقييم العقارات المجانية وتصفح أفضل الفرص السكنية والتجارية.">
+    <meta name="keywords" content="عقارات المنصورة, أسعار المتر في المنصورة, شقق للبيع في المنصورة, محلات للبيع في المنصورة, حي الجامعة, توريل, المشاية, طلخا">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --primary-dark: #093154;
+            --secondary: #d97706;
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
+        body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.7; }
+        .container { width: 92%; max-width: 1150px; margin: auto; }
+        
+        /* Header */
+        header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+        .nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { font-size: 1.4rem; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--secondary); }
+        .nav-links a { margin-right: 20px; text-decoration: none; color: var(--text-dark); font-weight: 600; font-size: 0.95rem; }
+        .nav-links a:hover { color: var(--primary); }
+        .btn-cta { background: var(--secondary); color: var(--white) !important; padding: 8px 18px; border-radius: 8px; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: var(--white); padding: 60px 0; text-align: center; }
+        .hero h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 15px; }
+        .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto 25px; opacity: 0.9; }
+
+        /* Calculator Card */
+        .calc-section { margin-top: -35px; margin-bottom: 50px; }
+        .calc-card { background: var(--white); padding: 30px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.08); border: 1px solid var(--border); }
+        .calc-title { font-size: 1.4rem; font-weight: 800; color: var(--primary); margin-bottom: 5px; text-align: center; }
+        .calc-sub { text-align: center; color: var(--text-muted); margin-bottom: 25px; font-size: 0.95rem; }
+        .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }
+        .form-group label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.9rem; }
+        .form-group select, .form-group input { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; background: #fff; }
+        .calc-btn { width: 100%; background: var(--primary); color: #fff; border: none; padding: 14px; border-radius: 8px; font-size: 1.1rem; font-weight: 700; cursor: pointer; margin-top: 20px; transition: 0.2s; }
+        .calc-btn:hover { background: var(--primary-dark); }
+        
+        .result-box { display: none; margin-top: 25px; padding: 20px; background: #eff6ff; border: 2px dashed var(--primary); border-radius: 12px; text-align: center; }
+        .result-price { font-size: 1.8rem; font-weight: 800; color: var(--primary); margin: 10px 0; }
+        .whatsapp-btn { display: inline-block; background: #16a34a; color: #fff; padding: 12px 25px; border-radius: 8px; text-decoration: none; font-weight: 700; margin-top: 10px; }
+
+        /* Sections */
+        section { padding: 45px 0; }
+        .section-title { font-size: 1.6rem; font-weight: 800; color: var(--primary); margin-bottom: 10px; }
+        .section-desc { color: var(--text-muted); margin-bottom: 30px; }
+
+        /* Price Table */
+        .table-wrapper { overflow-x: auto; background: var(--white); border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.04); }
+        table { width: 100%; border-collapse: collapse; text-align: right; }
+        th, td { padding: 15px; border-bottom: 1px solid var(--border); }
+        th { background: var(--primary); color: var(--white); font-weight: 700; }
+        tr:hover { background: #f1f5f9; }
+
+        /* Cards Grid */
+        .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: var(--white); border-radius: 12px; padding: 22px; border: 1px solid var(--border); box-shadow: 0 4px 10px rgba(0,0,0,0.03); }
+        .badge { display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.8rem; font-weight: 700; margin-bottom: 10px; }
+        .badge-comm { background: #fef3c7; color: #b45309; }
+        .badge-res { background: #dbeafe; color: #1d4ed8; }
+        .card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+        .card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 15px; }
+        .card-price { font-weight: 800; color: var(--primary); font-size: 1.15rem; margin-bottom: 15px; }
+        .card-link { display: block; text-align: center; background: var(--bg-light); color: var(--primary); padding: 10px; border-radius: 8px; text-decoration: none; font-weight: 700; border: 1px solid var(--primary); }
+        .card-link:hover { background: var(--primary); color: #fff; }
+
+        /* Footer */
+        footer { background: var(--primary-dark); color: #cbd5e1; padding: 40px 0 20px; margin-top: 50px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-bottom: 30px; }
+        footer h4 { color: var(--white); margin-bottom: 15px; }
+        footer a { color: #cbd5e1; text-decoration: none; display: block; margin-bottom: 8px; }
+        .copy { text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; font-size: 0.9rem; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <a href="#" class="logo">دليل <span>المنصورة</span> العقاري</a>
+        <nav class="nav-links">
+            <a href="#calculator">حاسبة الأسعار</a>
+            <a href="#prices">أسعار المتر 2026</a>
+            <a href="#listings">عقارات مميزة</a>
+            <a href="https://wa.me/201095263594?text=السلام عليكم، أريد استشارة عقارية في المنصورة" class="btn-cta" target="_blank">تواصل معنا</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>المرجع الأول لأسعار العقارات والفرص الاستثمارية في المنصورة</h1>
+        <p>بيانات حقيقية ومحدثة لأسعار المتر السكني والتجاري في أحياء المنصورة وطلخا، مع أداة تقييم فورية تساعدك على البيع والشراء بالسعر العادل.</p>
+    </div>
+</section>
+
+<div class="container calc-section" id="calculator">
+    <div class="calc-card">
+        <h2 class="calc-title">حاسبة السعر العادل لعقارك في المنصورة</h2>
+        <p class="calc-sub">اختر المنطقة ونوع العقار والمساحة للحصول على تقدير فوري بناءً على متوسطات السوق لعام 2026</p>
+        
+        <div class="calc-grid">
+            <div class="form-group">
+                <label>المنطقة / الحي</label>
+                <select id="area">
+                    <option value="28000">حي الجامعة (شارع جيهان / ترعة المنصورية)</option>
+                    <option value="32000">المشاية السفلية والعلوية</option>
+                    <option value="26000">توريل الجديدة والقديمة</option>
+                    <option value="25000">شارع قناة السويس</option>
+                    <option value="18000">جديلة والدراسات</option>
+                    <option value="17500">طلخا (التقسيمات الرئيسية)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>نوع العقار</label>
+                <select id="type">
+                    <option value="1">سكني (شقة)</option>
+                    <option value="2.3">تجاري (محل / صيدلية)</option>
+                    <option value="1.4">إداري / عيادة طبية</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>حالة التشطيب</label>
+                <select id="finish">
+                    <option value="0.85">طوب أحمر / نصف تشطيب</option>
+                    <option value="1">تشطيب لوكس</option>
+                    <option value="1.15">سوبر لوكس / الترا لوكس</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>المساحة (بالمتر المربع)</label>
+                <input type="number" id="size" placeholder="مثال: 140" min="15" max="2000" value="140">
+            </div>
+        </div>
+
+        <button class="calc-btn" onclick="calculatePrice()">احسب السعر التقديري الآن</button>
+
+        <div class="result-box" id="resultBox">
+            <p>القيمة التقديرية العادلة للعقار في السوق الحالي:</p>
+            <div class="result-price" id="priceOutput">0 جنيه</div>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">ملاحظة: يختلف السعر الفعلي حسب الدور، واجهة الشارع، ونظام السداد.</p>
+            <a id="waResultLink" href="#" target="_blank" class="whatsapp-btn">اطلب تقييماً دقيقاً أو اعرض عقارك معنا عبر واتساب</a>
+        </div>
+    </div>
+</div>
+
+<section id="prices">
+    <div class="container">
+        <h2 class="section-title">متوسط أسعار المتر في أحياء المنصورة (تحديث 2026)</h2>
+        <p class="section-desc">جدول استرشادي يوضح متوسط سعر المتر المربع للوحدات السكنية والتجارية في أبرز مناطق المنصورة:</p>
+        
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>المنطقة / الحي</th>
+                        <th>متوسط المتر السكني</th>
+                        <th>متوسط المتر التجاري</th>
+                        <th>أبرز المميزات والطلب</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>حي الجامعة</strong></td>
+                        <td>25,000 - 33,000 ج.م</td>
+                        <td>65,000 - 110,000 ج.م</td>
+                        <td>أعلى طلب للسكن الطلابي والعيادات والمحلات</td>
+                    </tr>
+                    <tr>
+                        <td><strong>المشاية</strong></td>
+                        <td>30,000 - 42,000 ج.م</td>
+                        <td>80,000 - 140,000 ج.م</td>
+                        <td>واجهة النيل، مطاعم، علامات تجارية كبرى</td>
+                    </tr>
+                    <tr>
+                        <td><strong>توريل</strong></td>
+                        <td>24,000 - 32,000 ج.م</td>
+                        <td>55,000 - 95,000 ج.م</td>
+                        <td>سكن عائلي راقٍ ومقرات إدارية هادئة</td>
+                    </tr>
+                    <tr>
+                        <td><strong>قناة السويس</strong></td>
+                        <td>22,000 - 29,000 ج.م</td>
+                        <td>60,000 - 100,000 ج.م</td>
+                        <td>شريان تجاري رئيسي ومناسب للمعارض والبنوك</td>
+                    </tr>
+                    <tr>
+                        <td><strong>طلخا</strong></td>
+                        <td>15,000 - 22,000 ج.م</td>
+                        <td>35,000 - 65,000 ج.م</td>
+                        <td>أسعار تنافسية وقرب مباشر من قلب المنصورة</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<section id="listings">
+    <div class="container">
+        <h2 class="section-title">فرص عقارية مختارة في المنصورة</h2>
+        <p class="section-desc">عروض تم فحص أوراقها وتسعيرها بدقة لضمان أفضل عائد استثماري أو سكني:</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <span class="badge badge-comm">تجاري / استثماري</span>
+                <h3>محل تجاري ناصية يصلح صيدلية - حي الجامعة</h3>
+                <p>مساحة 55 متر، واجهة مميزة على شارع حيوي قريب من بوابة الجامعة، عدادات كاملة.</p>
+                <div class="card-price">السعر: يُحدد عند المعاينة</div>
+                <a href="https://wa.me/201095263594?text=استفسار عن المحل التجاري في حي الجامعة" target="_blank" class="card-link">اطلب التفاصيل والمعاينة</a>
+            </div>
+
+            <div class="card">
+                <span class="badge badge-res">سكني / عائلي</span>
+                <h3>شقة 155 متر سوبر لوكس - توريل الجديدة</h3>
+                <p>3 غرف نوم، ريسبشن 3 قطع، الدور الخامس، أسانسير حديث، حصة في الأرض.</p>
+                <div class="card-price">السعر: 3,850,000 ج.م</div>
+                <a href="https://wa.me/201095263594?text=استفسار عن شقة توريل 155 متر" target="_blank" class="card-link">اطلب التفاصيل والمعاينة</a>
+            </div>
+
+            <div class="card">
+                <span class="badge badge-comm">إداري / طبي</span>
+                <h3>مقر عيادة 90 متر - شارع جيهان</h3>
+                <p>برج طبي مرخص بالكامل، تشطيب جاهز للاستلام الفوري، موقع يخدم آلاف المرضى يومياً.</p>
+                <div class="card-price">السعر: 2,900,000 ج.م</div>
+                <a href="https://wa.me/201095263594?text=استفسار عن عيادة شارع جيهان" target="_blank" class="card-link">اطلب التفاصيل والمعاينة</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>دليل المنصورة العقاري</h4>
+                <p>منصة متخصصة في تحليل أسعار العقارات وتوفير الفرص السكنية والتجارية الموثوقة في المنصورة والدلتا.</p>
+            </div>
+            <div>
+                <h4>أدلة المناطق</h4>
+                <a href="#prices">أسعار العقارات في حي الجامعة</a>
+                <a href="#prices">أسعار الشقق في توريل</a>
+                <a href="#prices">محلات للبيع في شارع قناة السويس</a>
+                <a href="#prices">عقارات طلخا</a>
+            </div>
+            <div>
+                <h4>تواصل مباشر</h4>
+                <a href="https://wa.me/201095263594" target="_blank">واتساب: 01095263594</a>
+                <p>المنصورة - الدقهلية، مصر</p>
+            </div>
+        </div>
+        <div class="copy">
+            جميع الحقوق محفوظة © 2026 دليل المنصورة العقاري
+        </div>
+    </div>
+</footer>
+
+<script>
+    function calculatePrice() {
+        const basePrice = parseFloat(document.getElementById('area').value);
+        const typeMult = parseFloat(document.getElementById('type').value);
+        const finishMult = parseFloat(document.getElementById('finish').value);
+        const size = parseFloat(document.getElementById('size').value);
+
+        if (!size || size <= 0) {
+            alert("يرجى إدخال مساحة صحيحة بالمتر المربع");
+            return;
+        }
+
+        const total = Math.round(basePrice * typeMult * finishMult * size);
+        const formattedTotal = total.toLocaleString('ar-EG') + " جنيه مصري";
+
+        document.getElementById('priceOutput').innerText = formattedTotal;
+        document.getElementById('resultBox').style.display = "block";
+
+        const areaText = document.getElementById('area').options[document.getElementById('area').selectedIndex].text;
+        const typeText = document.getElementById('type').options[document.getElementById('type').selectedIndex].text;
+        const msg = `السلام عليكم، استخدمت حاسبة دليل المنصورة العقاري (${typeText} في ${areaText} مساحة ${size} متر - التقدير ${total.toLocaleString()} جنيه) وأريد تقييماً دقيقاً.`;
+        
+        document.getElementById('waResultLink').href = `https://wa.me/201095263594?text=${encodeURIComponent(msg)}`;
+    }
+</script>
+
+</body>
+  </html>
+  
