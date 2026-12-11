@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>دليل المنصورة العقاري | أسعار الشقق والفلل والأراضي في المنصورة 2026</title>
-  <meta name="description" content="دليل المنصورة العقاري الشامل للشقق والفلل والأراضي في حي الجامعة، كورنيش النيل، تقسيم طرطور، وتوريل مع حاسبة التقييم العقاري الذكية." />
-  <meta name="keywords" content="عقارات المنصورة، شقق للبيع في المنصورة، أسعار العقارات في المنصورة، حي الجامعة، كورنيش النيل، تقسيم طرطور، دليل المنصورة العقاري" />
+  <title>دليل المنصورة العقاري | أسعار المتر وشقق ومحلات للبيع في المنصورة 2026</title>
+  <meta name="description" content="دليل المنصورة العقاري الأول: اعرف سعر المتر المحدث في حي الجامعة، توريل، المشاية، قناة السويس، وطلخا. استخدم حاسبة تقييم العقارات المجانية وتصفح أفضل الفرص السكنية والتجارية." />
+  <meta name="keywords" content="عقارات المنصورة, أسعار المتر في المنصورة, شقق للبيع في المنصورة, محلات للبيع في المنصورة, حي الجامعة, توريل, المشاية, طلخا" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
@@ -27,196 +27,122 @@
       margin: 0;
       padding: 0;
       font-family: 'Cairo', sans-serif;
+      -webkit-tap-highlight-color: rgba(234, 179, 8, 0.25);
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       background-color: var(--bg-main);
       color: var(--text-main);
-      line-height: 1.65;
-      padding-bottom: 88px;
+      line-height: 1.7;
+      padding-bottom: 84px;
       overflow-x: hidden;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1150px;
+      margin: auto;
     }
 
     /* Header */
     header {
       position: sticky;
       top: 0;
-      z-index: 1000;
-      background: rgba(6, 15, 26, 0.95);
-      backdrop-filter: blur(12px);
+      z-index: 900;
+      background: rgba(6, 15, 26, 0.96);
       border-bottom: 1px solid var(--border-subtle);
-      padding: 12px 16px;
+      padding: 12px 0;
     }
 
-    .nav-container {
-      max-width: 1100px;
-      margin: 0 auto;
+    .nav {
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      align-items: center;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
-    .brand {
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .logo span { color: var(--gold); }
+
+    .nav-links {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
       text-decoration: none;
       color: var(--text-main);
-      min-width: 0;
-    }
-
-    .brand-icon {
-      width: 40px;
-      height: 40px;
-      flex-shrink: 0;
-      background: linear-gradient(135deg, rgba(234, 179, 8, 0.22), rgba(234, 179, 8, 0.05));
-      border: 1px solid var(--gold);
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .brand-text h1 {
-      font-size: 1.05rem;
-      font-weight: 800;
-      line-height: 1.25;
-      white-space: nowrap;
-    }
-
-    .brand-text span {
-      font-size: 0.7rem;
-      color: var(--gold);
-      font-weight: 600;
-      display: block;
-    }
-
-    .location-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(234, 179, 8, 0.14);
-      border: 1px solid var(--border-subtle);
-      color: var(--gold-light);
-      padding: 6px 12px;
-      border-radius: 20px;
-      font-size: 0.78rem;
       font-weight: 700;
-      flex-shrink: 0;
+      font-size: 0.9rem;
     }
 
-    .search-wrapper {
-      max-width: 1100px;
-      margin: 10px auto 0;
-      position: relative;
+    .nav-links a:hover { color: var(--gold); }
+
+    .btn-cta {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #060f1a !important;
+      padding: 7px 15px;
+      border-radius: 10px;
+      font-weight: 800 !important;
     }
 
-    .search-input {
-      width: 100%;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 11px 40px 11px 14px;
-      color: var(--text-main);
-      font-size: 0.88rem;
-      outline: none;
-    }
-
-    .search-input:focus {
-      border-color: var(--gold);
-    }
-
-    .search-icon {
-      position: absolute;
-      right: 13px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--gold);
-      pointer-events: none;
-    }
-
-    .container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 16px;
-    }
-
-    /* Hero Banner */
+    /* Hero */
     .hero {
-      border-radius: 22px;
-      background: radial-gradient(circle at 75% 20%, rgba(234, 179, 8, 0.18), transparent 55%),
+      background: radial-gradient(circle at 80% 20%, rgba(234, 179, 8, 0.18), transparent 55%),
                   linear-gradient(145deg, #10253f 0%, #071220 70%, #152b47 100%);
-      border: 1px solid var(--border-subtle);
-      padding: 22px 18px;
-      margin-bottom: 22px;
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 46px 0 65px;
+      text-align: center;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-      align-items: center;
-    }
-
-    @media (min-width: 768px) {
-      .hero-grid {
-        grid-template-columns: 1.15fr 0.85fr;
-      }
-    }
-
-    .hero-tag {
-      display: inline-block;
-      background: rgba(16, 185, 129, 0.15);
-      border: 1px solid rgba(16, 185, 129, 0.4);
-      color: #6ee7b7;
-      padding: 4px 12px;
-      border-radius: 20px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-
-    .hero h2 {
-      font-size: 1.45rem;
+    .hero h1 {
+      font-size: 1.85rem;
       font-weight: 900;
-      line-height: 1.35;
-      margin-bottom: 10px;
       color: var(--gold-light);
+      margin-bottom: 12px;
+      line-height: 1.35;
     }
 
     .hero p {
+      font-size: 1rem;
+      max-width: 740px;
+      margin: 0 auto 22px;
       color: var(--text-muted);
-      font-size: 0.9rem;
-      margin-bottom: 16px;
     }
 
     .filter-tabs {
+      max-width: 440px;
+      margin: 0 auto;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      background: rgba(6, 15, 26, 0.85);
+      background: rgba(6, 15, 26, 0.9);
       padding: 6px;
       border-radius: 14px;
-      border: 1px solid rgba(234, 179, 8, 0.2);
+      border: 1px solid var(--border-subtle);
     }
 
     .tab-btn {
-      background: transparent;
-      border: none;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid transparent;
       color: var(--text-main);
       padding: 10px 6px;
       border-radius: 10px;
       font-weight: 800;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       cursor: pointer;
-      transition: 0.2s;
+      touch-action: manipulation;
     }
 
     .tab-btn.active {
@@ -224,621 +150,543 @@
       color: #060f1a;
     }
 
-    .hero-art svg {
-      width: 100%;
-      max-width: 340px;
-      height: auto;
-      display: block;
-      margin: 0 auto;
+    /* Calculator */
+    .calc-section {
+      margin-top: -35px;
+      margin-bottom: 36px;
+      position: relative;
+      z-index: 10;
     }
 
-    /* Smart Calculator Card */
     .calc-card {
-      background: linear-gradient(145deg, #10243d 0%, #0a1727 100%);
+      background: linear-gradient(145deg, #0f2239 0%, #091524 100%);
+      padding: 24px 20px;
+      border-radius: 18px;
       border: 1px solid var(--gold);
-      border-radius: 20px;
-      padding: 18px;
-      margin-bottom: 24px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
     }
 
-    .calc-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .calc-title h3 {
-      font-size: 1.12rem;
-      font-weight: 800;
+    .calc-title {
+      font-size: 1.35rem;
+      font-weight: 900;
       color: var(--gold-light);
-      margin-bottom: 4px;
+      text-align: center;
+      margin-bottom: 6px;
     }
 
-    .calc-title p {
-      font-size: 0.82rem;
+    .calc-sub {
+      text-align: center;
       color: var(--text-muted);
+      margin-bottom: 20px;
+      font-size: 0.9rem;
     }
 
-    .calc-controls {
+    .calc-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 14px;
-    }
-
-    @media (min-width: 768px) {
-      .calc-controls {
-        grid-template-columns: repeat(3, 1fr);
-        align-items: end;
-      }
     }
 
     .form-group label {
       display: block;
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-bottom: 6px;
       font-weight: 700;
+      margin-bottom: 6px;
+      font-size: 0.88rem;
+      color: var(--text-main);
     }
 
-    .form-control {
+    .form-group select,
+    .form-group input {
       width: 100%;
-      background: #060f1a;
+      padding: 11px 12px;
       border: 1px solid rgba(234, 179, 8, 0.35);
+      border-radius: 10px;
+      font-size: 0.95rem;
+      background: #060f1a;
       color: var(--text-main);
-      padding: 10px 12px;
-      border-radius: 12px;
-      font-size: 0.88rem;
       outline: none;
     }
 
-    input[type="range"] {
+    .calc-btn {
       width: 100%;
-      accent-color: var(--gold);
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #060f1a;
+      border: none;
+      padding: 13px;
+      border-radius: 10px;
+      font-size: 1.05rem;
+      font-weight: 900;
       cursor: pointer;
+      margin-top: 18px;
+      touch-action: manipulation;
     }
 
-    .calc-result-box {
-      margin-top: 16px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.4);
+    .result-box {
+      display: none;
+      margin-top: 20px;
+      padding: 18px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1.5px dashed var(--emerald);
       border-radius: 14px;
-      padding: 14px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      text-align: center;
     }
 
-    .calc-price {
-      font-size: 1.25rem;
+    .result-price {
+      font-size: 1.6rem;
       font-weight: 900;
       color: #34d399;
-      display: block;
+      margin: 8px 0;
     }
 
-    /* Section Head */
-    .section-head {
+    .matched-offer {
+      margin: 12px auto 0;
+      max-width: 650px;
+      background: rgba(6, 15, 26, 0.85);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .matched-offer strong { color: var(--gold-light); }
+
+    .whatsapp-btn {
+      display: inline-block;
+      background: var(--emerald);
+      color: #041f15;
+      padding: 11px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 900;
+      margin-top: 12px;
+    }
+
+    /* Sections */
+    section { padding: 34px 0; }
+
+    .section-header-row {
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      align-items: center;
       flex-wrap: wrap;
-      margin-bottom: 14px;
+      gap: 10px;
+      margin-bottom: 8px;
     }
 
-    .section-head h3 {
-      font-size: 1.15rem;
-      font-weight: 800;
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: var(--gold-light);
     }
 
     .results-badge {
-      font-size: 0.8rem;
-      color: var(--gold-light);
-      background: rgba(234, 179, 8, 0.12);
-      border: 1px solid var(--border-subtle);
-      padding: 4px 10px;
-      border-radius: 12px;
-      font-weight: 700;
-    }
-
-    /* Properties Grid */
-    .properties-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-
-    @media (min-width: 640px) {
-      .properties-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (min-width: 960px) {
-      .properties-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    .prop-card {
-      background: var(--bg-card);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 18px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .prop-visual {
-      position: relative;
-      height: 150px;
-      background: radial-gradient(circle at center, rgba(234, 179, 8, 0.16), transparent 70%),
-                  linear-gradient(135deg, #163254, #091524);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .prop-badge {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: var(--emerald);
-      color: #041f15;
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 20px;
-    }
-
-    .prop-type-tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(6, 15, 26, 0.85);
-      border: 1px solid var(--border-subtle);
-      color: var(--gold-light);
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 20px;
-    }
-
-    .prop-body {
-      padding: 16px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .prop-title {
-      font-size: 1.05rem;
-      font-weight: 800;
-      margin-bottom: 5px;
-    }
-
-    .prop-loc {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-    }
-
-    .prop-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      margin-bottom: 12px;
-    }
-
-    .prop-price {
-      font-size: 1.05rem;
-      font-weight: 900;
-      color: var(--gold-light);
-    }
-
-    .prop-area {
-      font-size: 0.8rem;
-      color: var(--text-main);
-      background: rgba(255, 255, 255, 0.07);
-      padding: 3px 9px;
-      border-radius: 8px;
-      font-weight: 700;
-    }
-
-    .prop-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .btn-wa, .btn-call {
-      text-decoration: none;
-      padding: 9px;
-      border-radius: 10px;
-      font-size: 0.84rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .btn-wa {
-      background: var(--emerald);
-      color: #041f15;
-    }
-
-    .btn-call {
       background: rgba(234, 179, 8, 0.14);
-      border: 1px solid var(--gold);
+      border: 1px solid var(--border-subtle);
       color: var(--gold-light);
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      margin-bottom: 22px;
+      font-size: 0.95rem;
+    }
+
+    /* Price Table */
+    .table-wrapper {
+      overflow-x: auto;
+      background: var(--bg-card);
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+      min-width: 560px;
+    }
+
+    th, td {
+      padding: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      font-size: 0.92rem;
+    }
+
+    th {
+      background: #10253f;
+      color: var(--gold-light);
+      font-weight: 800;
+    }
+
+    tr:hover { background: rgba(234, 179, 8, 0.05); }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .badge-comm {
+      background: rgba(234, 179, 8, 0.16);
+      color: var(--gold-light);
+      border: 1px solid rgba(234, 179, 8, 0.35);
+    }
+
+    .badge-res {
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .card-price {
+      font-weight: 900;
+      color: #34d399;
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+    }
+
+    .card-link {
+      display: block;
+      text-align: center;
+      background: rgba(234, 179, 8, 0.12);
+      color: var(--gold-light);
+      padding: 10px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      border: 1px solid var(--gold);
+    }
+
+    .card-link:hover {
+      background: var(--gold);
+      color: #060f1a;
     }
 
     .empty-msg {
       text-align: center;
-      padding: 24px;
+      padding: 20px;
       background: var(--bg-card);
       border: 1px dashed var(--border-subtle);
-      border-radius: 16px;
+      border-radius: 14px;
       color: var(--text-muted);
+      margin-top: 14px;
+    }
+
+    /* Footer */
+    footer {
+      background: #040a12;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 36px 0 24px;
+      margin-top: 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 24px;
       margin-bottom: 24px;
     }
 
-    /* Trust Banner */
-    .trust-banner {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 20px;
-      padding: 20px 14px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      text-align: center;
-      margin-bottom: 20px;
+    footer h4 {
+      color: var(--gold-light);
+      margin-bottom: 12px;
+      font-weight: 800;
     }
 
-    .stat-item h4 {
-      font-size: 1.2rem;
-      font-weight: 900;
-      color: var(--gold);
-    }
-
-    .stat-item p {
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      font-weight: 700;
-    }
-
-    /* Bottom Mobile Nav */
-    .bottom-nav {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: rgba(6, 15, 26, 0.97);
-      backdrop-filter: blur(12px);
-      border-top: 1px solid var(--border-subtle);
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      padding: 8px 4px;
-      z-index: 1000;
-    }
-
-    .nav-item {
+    footer a {
+      color: var(--text-main);
       text-decoration: none;
-      color: var(--text-muted);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 3px;
-      font-size: 0.72rem;
-      font-weight: 700;
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
     }
 
-    .nav-item.active, .nav-item:hover {
-      color: var(--gold);
+    footer a:hover { color: var(--gold); }
+
+    .copy {
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 18px;
+      font-size: 0.86rem;
     }
 
-    .hidden {
-      display: none !important;
+    .hidden { display: none !important; }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero h1 { font-size: 1.45rem; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
-  <header>
-    <div class="nav-container">
-      <a href="#top" class="brand">
-        <div class="brand-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#eab308" stroke-width="2.2">
-            <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/>
-          </svg>
-        </div>
-        <div class="brand-text">
-          <h1>دليل المنصورة العقاري</h1>
-          <span>Mansoura Real Estate Guide</span>
-        </div>
-      </a>
-      <div class="location-badge">
-        <span>المنصورة</span>
+<header>
+  <div class="container nav">
+    <a href="#" class="logo">دليل <span>المنصورة</span> العقاري</a>
+    <nav class="nav-links">
+      <a href="#calculator">حاسبة الأسعار</a>
+      <a href="#prices">أسعار المتر 2026</a>
+      <a href="#listings">عقارات مميزة</a>
+      <a href="https://wa.me/201095263594?text=السلام عليكم، أريد استشارة عقارية في المنصورة" class="btn-cta" target="_blank">تواصل معنا (01095263594)</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>المرجع الأول لأسعار العقارات والفرص الاستثمارية في المنصورة</h1>
+    <p>بيانات حقيقية ومحدثة لأسعار المتر السكني والتجاري في أحياء المنصورة وطلخا، مع أداة تقييم فورية تساعدك على البيع والشراء بالسعر العادل.</p>
+
+    <div class="filter-tabs" role="tablist">
+      <button type="button" class="tab-btn active" onclick="setOfferFilter('all', this)">الكل</button>
+      <button type="button" class="tab-btn" onclick="setOfferFilter('شراء', this)">شراء</button>
+      <button type="button" class="tab-btn" onclick="setOfferFilter('تقسيط', this)">تقسيط</button>
+    </div>
+  </div>
+</section>
+
+<div class="container calc-section" id="calculator">
+  <div class="calc-card">
+    <h2 class="calc-title">حاسبة السعر العادل لعقارك في المنصورة</h2>
+    <p class="calc-sub">اختر المنطقة ونوع العقار والمساحة للحصول على تقدير فوري بناءً على متوسطات السوق لعام 2026</p>
+
+    <div class="calc-grid">
+      <div class="form-group">
+        <label for="area">المنطقة / الحي</label>
+        <select id="area">
+          <option value="28000">حي الجامعة (شارع جيهان / ترعة المنصورية)</option>
+          <option value="32000">المشاية السفلية والعلوية</option>
+          <option value="26000">توريل الجديدة والقديمة</option>
+          <option value="25000">شارع قناة السويس</option>
+          <option value="18000">جديلة والدراسات</option>
+          <option value="17500">طلخا (التقسيمات الرئيسية)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="type">نوع العقار</label>
+        <select id="type">
+          <option value="1">سكني (شقة)</option>
+          <option value="2.3">تجاري (محل / صيدلية)</option>
+          <option value="1.4">إداري / عيادة طبية</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="finish">حالة التشطيب</label>
+        <select id="finish">
+          <option value="0.85">طوب أحمر / نصف تشطيب</option>
+          <option value="1">تشطيب لوكس</option>
+          <option value="1.15">سوبر لوكس / الترا لوكس</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="size">المساحة (بالمتر المربع)</label>
+        <input type="number" id="size" placeholder="مثال: 140" min="15" max="2000" value="140">
       </div>
     </div>
 
-    <div class="search-wrapper">
-      <input type="text" id="searchInput" class="search-input" placeholder="ابحث عن حي الجامعة، كورنيش النيل، تقسيم طرطور..." oninput="filterProperties()" />
-      <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-      </svg>
+    <button type="button" class="calc-btn" onclick="calculatePrice()">احسب السعر التقديري واعرض العقار المناسب</button>
+
+    <div class="result-box" id="resultBox">
+      <p>القيمة التقديرية العادلة للعقار في السوق الحالي:</p>
+      <div class="result-price" id="priceOutput">0 جنيه</div>
+      <p style="font-size: 0.88rem; color: var(--text-muted);">ملاحظة: يختلف السعر الفعلي حسب الدور، واجهة الشارع، ونظام السداد.</p>
+
+      <div class="matched-offer" id="matchedOfferBox">
+        العقار الأقرب المناسب لتقديرك: <strong id="matchedOfferTitle">-</strong> — <span id="matchedOfferPrice" style="color:#34d399; font-weight:800;"></span>
+      </div>
+
+      <a id="waResultLink" href="#" target="_blank" class="whatsapp-btn">اطلب تقييماً دقيقاً أو استفسر الآن (01095263594)</a>
     </div>
-  </header>
+  </div>
+</div>
 
-  <main class="container" id="top">
+<section id="prices">
+  <div class="container">
+    <h2 class="section-title">متوسط أسعار المتر في أحياء المنصورة (تحديث 2026)</h2>
+    <p class="section-desc">جدول استرشادي يوضح متوسط سعر المتر المربع للوحدات السكنية والتجارية في أبرز مناطق المنصورة:</p>
 
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-grid">
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>المنطقة / الحي</th>
+            <th>متوسط المتر السكني</th>
+            <th>متوسط المتر التجاري</th>
+            <th>أبرز المميزات والطلب</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>حي الجامعة</strong></td>
+            <td>25,000 - 33,000 ج.م</td>
+            <td>65,000 - 110,000 ج.م</td>
+            <td>أعلى طلب للسكن الطلابي والعيادات والمحلات</td>
+          </tr>
+          <tr>
+            <td><strong>المشاية</strong></td>
+            <td>30,000 - 42,000 ج.م</td>
+            <td>80,000 - 140,000 ج.م</td>
+            <td>واجهة النيل، مطاعم، علامات تجارية كبرى</td>
+          </tr>
+          <tr>
+            <td><strong>توريل</strong></td>
+            <td>24,000 - 32,000 ج.م</td>
+            <td>55,000 - 95,000 ج.م</td>
+            <td>سكن عائلي راقٍ ومقرات إدارية هادئة</td>
+          </tr>
+          <tr>
+            <td><strong>قناة السويس</strong></td>
+            <td>22,000 - 29,000 ج.م</td>
+            <td>60,000 - 100,000 ج.م</td>
+            <td>شريان تجاري رئيسي ومناسب للمعارض والبنوك</td>
+          </tr>
+          <tr>
+            <td><strong>طلخا</strong></td>
+            <td>15,000 - 22,000 ج.م</td>
+            <td>35,000 - 65,000 ج.م</td>
+            <td>أسعار تنافسية وقرب مباشر من قلب المنصورة</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="listings">
+  <div class="container">
+    <div class="section-header-row">
+      <h2 class="section-title">فرص عقارية مختارة في المنصورة</h2>
+      <span class="results-badge" id="offersCount">عرض 3 عروض</span>
+    </div>
+    <p class="section-desc">عروض تم فحص أوراقها وتسعيرها بدقة لضمان أفضل عائد استثماري أو سكني:</p>
+
+    <div class="cards-grid" id="offersGrid">
+      <div class="card" data-mode="شراء تقسيط" data-price="0" data-title="محل تجاري ناصية يصلح صيدلية - حي الجامعة">
         <div>
-          <div class="hero-tag">✦ تحديث أسعار سوق المنصورة 2026</div>
-          <h2>ابحث عن عقارك المثالي في المنصورة</h2>
-          <p>دليلك الشامل للشقق والفلل والأراضي بأدق تفاصيل الأسعار والتقييم العقاري الفوري.</p>
-
-          <div class="filter-tabs" role="tablist">
-            <button type="button" class="tab-btn active" onclick="setCategory('all', this)">الكل</button>
-            <button type="button" class="tab-btn" onclick="setCategory('شراء', this)">شراء</button>
-            <button type="button" class="tab-btn" onclick="setCategory('تقسيط', this)">تقسيط</button>
-          </div>
+          <span class="badge badge-comm">تجاري / استثماري • شراء / تقسيط</span>
+          <h3>محل تجاري ناصية يصلح صيدلية - حي الجامعة</h3>
+          <p>مساحة 55 متر، واجهة مميزة على شارع حيوي قريب من بوابة الجامعة، عدادات كاملة.</p>
         </div>
-
-        <!-- Enhanced Architectural Skyline SVG -->
-        <div class="hero-art">
-          <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#fde047"/>
-                <stop offset="100%" stop-color="#ca8a04"/>
-              </linearGradient>
-              <linearGradient id="towerGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#1f426b"/>
-                <stop offset="100%" stop-color="#0b192c"/>
-              </linearGradient>
-              <linearGradient id="waterGrad" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#0284c7" stop-opacity="0.6"/>
-                <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
-                <stop offset="100%" stop-color="#0284c7" stop-opacity="0.6"/>
-              </linearGradient>
-            </defs>
-
-            <!-- Back Skyline -->
-            <rect x="25" y="95" width="44" height="82" rx="5" fill="#122742" stroke="#eab308" stroke-opacity="0.3"/>
-            <rect x="285" y="88" width="48" height="89" rx="5" fill="#122742" stroke="#eab308" stroke-opacity="0.3"/>
-
-            <!-- Left Building -->
-            <rect x="58" y="72" width="66" height="105" rx="7" fill="url(#towerGrad)" stroke="url(#goldGrad)" stroke-width="1.5"/>
-            <rect x="70" y="86" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.85"/>
-            <rect x="94" y="86" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.45"/>
-            <rect x="70" y="110" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.45"/>
-            <rect x="94" y="110" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.85"/>
-            <rect x="70" y="134" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.7"/>
-            <rect x="94" y="134" width="14" height="14" rx="2" fill="#fde047" fill-opacity="0.4"/>
-
-            <!-- Main Luxury Center Tower -->
-            <rect x="134" y="32" width="90" height="145" rx="9" fill="url(#towerGrad)" stroke="url(#goldGrad)" stroke-width="2.2"/>
-            <polygon points="179,12 224,32 134,32" fill="url(#goldGrad)"/>
-            <rect x="150" y="48" width="20" height="18" rx="3" fill="#fde047"/>
-            <rect x="188" y="48" width="20" height="18" rx="3" fill="#fde047" fill-opacity="0.65"/>
-            <rect x="150" y="76" width="20" height="18" rx="3" fill="#fde047" fill-opacity="0.55"/>
-            <rect x="188" y="76" width="20" height="18" rx="3" fill="#fde047"/>
-            <rect x="150" y="104" width="20" height="18" rx="3" fill="#fde047"/>
-            <rect x="188" y="104" width="20" height="18" rx="3" fill="#fde047" fill-opacity="0.75"/>
-            <rect x="150" y="132" width="20" height="18" rx="3" fill="#fde047" fill-opacity="0.6"/>
-            <rect x="188" y="132" width="20" height="18" rx="3" fill="#fde047"/>
-
-            <!-- Right Emerald Accent Building -->
-            <rect x="234" y="64" width="70" height="113" rx="7" fill="url(#towerGrad)" stroke="#10b981" stroke-width="1.6"/>
-            <rect x="248" y="80" width="42" height="13" rx="3" fill="#34d399" fill-opacity="0.55"/>
-            <rect x="248" y="103" width="42" height="13" rx="3" fill="#34d399" fill-opacity="0.85"/>
-            <rect x="248" y="126" width="42" height="13" rx="3" fill="#34d399" fill-opacity="0.45"/>
-
-            <!-- Corniche & Nile -->
-            <line x1="12" y1="177" x2="348" y2="177" stroke="url(#goldGrad)" stroke-width="2.5"/>
-            <path d="M12 188C85 181 155 198 230 187C280 180 320 192 348 186V214H12V188Z" fill="url(#waterGrad)"/>
-          </svg>
-        </div>
-      </div>
-    </section>
-
-    <!-- Smart Valuation Calculator -->
-    <section class="calc-card" id="calculator">
-      <div class="calc-header">
-        <div class="calc-title">
-          <h3>حاسبة التقييم العقاري الذكية</h3>
-          <p>احسب السعر التقديري الفوري للشقق والأراضي حسب المنطقة والمساحة في المنصورة</p>
-        </div>
-      </div>
-
-      <div class="calc-controls">
-        <div class="form-group">
-          <label for="areaZone">اختر الحي / المنطقة</label>
-          <select id="areaZone" class="form-control" onchange="calculatePrice()">
-            <option value="28000">كورنيش النيل (متوسط 28,000 ج/م)</option>
-            <option value="22000">توريل الجديدة (متوسط 22,000 ج/م)</option>
-            <option value="18500">حي الجامعة (متوسط 18,500 ج/م)</option>
-            <option value="14500">قناة السويس (متوسط 14,500 ج/م)</option>
-            <option value="9500">تقسيم طرطور / أراضي (متوسط 9,500 ج/م)</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="finishType">مستوى التشطيب / النوع</label>
-          <select id="finishType" class="form-control" onchange="calculatePrice()">
-            <option value="1">نصف تشطيب / طوب أحمر</option>
-            <option value="1.18" selected>تشطيب سوبر لوكس</option>
-            <option value="1.32">الترا سوبر لوكس / واجهة بحري</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="sqmRange">المساحة المطلوبة: <strong id="sqmValue" style="color:#fde047;">150 م²</strong></label>
-          <input type="range" id="sqmRange" min="70" max="450" step="10" value="150" oninput="calculatePrice()" />
-        </div>
-      </div>
-
-      <div class="calc-result-box">
         <div>
-          <span style="font-size:0.8rem; color:#94a3b8;">التقييم التقديري الإجمالي:</span>
-          <span class="calc-price" id="estimatedPrice">4,956,000 جنيه مصري</span>
+          <div class="card-price">السعر: يُحدد عند المعاينة</div>
+          <a href="https://wa.me/201095263594?text=استفسار عن المحل التجاري ناصية يصلح صيدلية - حي الجامعة" target="_blank" class="card-link">اطلب التفاصيل والمعاينة (01095263594)</a>
         </div>
-        <a href="https://wa.me/201095263594?text=مرحباً، أريد استشارة عقارية بخصوص تقييم عقار في المنصورة" target="_blank" class="btn-wa" style="padding: 10px 16px;">
-          اطلب تقييم دقيق واتساب
-        </a>
-      </div>
-    </section>
-
-    <!-- Properties Listings -->
-    <section id="areas">
-      <div class="section-head">
-        <h3>أبرز العروض والأحياء في المنصورة</h3>
-        <span class="results-badge" id="resultsCount">عرض 3 عروض</span>
       </div>
 
-      <div class="properties-grid" id="propertiesGrid">
-        <!-- Card 1 -->
-        <article class="prop-card" data-category="شراء" data-keywords="شقق كورنيش النيل النيل واجهة بحري شراء">
-          <div class="prop-visual">
-            <span class="prop-badge">مميز</span>
-            <span class="prop-type-tag">شراء</span>
-            <svg width="115" height="85" viewBox="0 0 120 90" fill="none">
-              <rect x="20" y="16" width="80" height="60" rx="6" fill="#1e3a5f" stroke="#eab308" stroke-width="1.6"/>
-              <rect x="32" y="28" width="16" height="14" rx="2" fill="#fde047"/>
-              <rect x="54" y="28" width="16" height="14" rx="2" fill="#fde047" fill-opacity="0.65"/>
-              <rect x="76" y="28" width="12" height="14" rx="2" fill="#fde047"/>
-              <path d="M10 78H110" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="prop-body">
-            <div>
-              <h4 class="prop-title">شقة فاخرة على كورنيش النيل</h4>
-              <p class="prop-loc">المنصورة • إطلالة مباشرة على النيل • تشطيب الترا لوكس</p>
-            </div>
-            <div>
-              <div class="prop-meta">
-                <span class="prop-price">4,200,000 ج.م</span>
-                <span class="prop-area">150 م²</span>
-              </div>
-              <div class="prop-actions">
-                <a href="https://wa.me/201095263594?text=تفاصيل شقة كورنيش النيل 150 متر" target="_blank" class="btn-wa">واتساب</a>
-                <a href="tel:+201095263594" class="btn-call">اتصال</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 2 -->
-        <article class="prop-card" data-category="تقسيط" data-keywords="عقارات حي الجامعة شقة تقسيط جامعة المنصورة">
-          <div class="prop-visual">
-            <span class="prop-badge">تقسيط مريح</span>
-            <span class="prop-type-tag">تقسيط</span>
-            <svg width="115" height="85" viewBox="0 0 120 90" fill="none">
-              <rect x="28" y="14" width="64" height="62" rx="6" fill="#173354" stroke="#10b981" stroke-width="1.6"/>
-              <rect x="40" y="26" width="14" height="14" rx="2" fill="#34d399"/>
-              <rect x="66" y="26" width="14" height="14" rx="2" fill="#34d399" fill-opacity="0.7"/>
-              <rect x="40" y="48" width="14" height="14" rx="2" fill="#34d399" fill-opacity="0.7"/>
-              <rect x="66" y="48" width="14" height="14" rx="2" fill="#34d399"/>
-              <path d="M12 78H108" stroke="#eab308" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="prop-body">
-            <div>
-              <h4 class="prop-title">شقة استثمارية في حي الجامعة</h4>
-              <p class="prop-loc">المنصورة • خطوات من بوابة الجامعة • تصلح سكني وإداري</p>
-            </div>
-            <div>
-              <div class="prop-meta">
-                <span class="prop-price">2,500,000 ج.م</span>
-                <span class="prop-area">160 م²</span>
-              </div>
-              <div class="prop-actions">
-                <a href="https://wa.me/201095263594?text=تفاصيل شقة حي الجامعة 160 متر" target="_blank" class="btn-wa">واتساب</a>
-                <a href="tel:+201095263594" class="btn-call">اتصال</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 3 -->
-        <article class="prop-card" data-category="شراء" data-keywords="أراضي تقسيم طرطور ارض مباني استثمار شراء">
-          <div class="prop-visual">
-            <span class="prop-badge">فرصة استثمار</span>
-            <span class="prop-type-tag">شراء</span>
-            <svg width="115" height="85" viewBox="0 0 120 90" fill="none">
-              <polygon points="20,65 60,35 100,65 60,78" fill="#13382c" stroke="#eab308" stroke-width="1.8"/>
-              <circle cx="60" cy="42" r="8" fill="#eab308"/>
-              <path d="M60 50V66" stroke="#fde047" stroke-width="2"/>
-            </svg>
-          </div>
-          <div class="prop-body">
-            <div>
-              <h4 class="prop-title">أرض مباني في تقسيم طرطور</h4>
-              <p class="prop-loc">المنصورة • واجهة بحري على شارع واسع • أوراق مسجلة</p>
-            </div>
-            <div>
-              <div class="prop-meta">
-                <span class="prop-price">1,500,000 ج.م</span>
-                <span class="prop-area">180 م²</span>
-              </div>
-              <div class="prop-actions">
-                <a href="https://wa.me/201095263594?text=تفاصيل أرض تقسيم طرطور 180 متر" target="_blank" class="btn-wa">واتساب</a>
-                <a href="tel:+201095263594" class="btn-call">اتصال</a>
-              </div>
-            </div>
-          </div>
-        </article>
+      <div class="card" data-mode="شراء تقسيط" data-price="3850000" data-title="شقة 155 متر سوبر لوكس - توريل الجديدة">
+        <div>
+          <span class="badge badge-res">سكني / عائلي • شراء / تقسيط</span>
+          <h3>شقة 155 متر سوبر لوكس - توريل الجديدة</h3>
+          <p>3 غرف نوم، ريسبشن 3 قطع، الدور الخامس، أسانسير حديث، حصة في الأرض.</p>
+        </div>
+        <div>
+          <div class="card-price">السعر: 3,850,000 ج.م</div>
+          <a href="https://wa.me/201095263594?text=استفسار عن شقة 155 متر سوبر لوكس - توريل الجديدة" target="_blank" class="card-link">اطلب التفاصيل والمعاينة (01095263594)</a>
+        </div>
       </div>
 
-      <div class="empty-msg hidden" id="emptyMsg">
-        لا توجد عروض مطابقة لاختيارك حالياً. جرّب الضغط على "الكل" أو غيّر كلمة البحث.
+      <div class="card" data-mode="شراء" data-price="2900000" data-title="مقر عيادة 90 متر - شارع جيهان">
+        <div>
+          <span class="badge badge-comm">إداري / طبي • شراء</span>
+          <h3>مقر عيادة 90 متر - شارع جيهان</h3>
+          <p>برج طبي مرخص بالكامل، تشطيب جاهز للاستلام الفوري، موقع يخدم آلاف المرضى يومياً.</p>
+        </div>
+        <div>
+          <div class="card-price">السعر: 2,900,000 ج.م</div>
+          <a href="https://wa.me/201095263594?text=استفسار عن مقر عيادة 90 متر - شارع جيهان" target="_blank" class="card-link">اطلب التفاصيل والمعاينة (01095263594)</a>
+        </div>
       </div>
-    </section>
+    </div>
 
-    <!-- Trust Banner -->
-    <section class="trust-banner" id="contact">
-      <div class="stat-item">
-        <h4>100%</h4>
-        <p>عقارات موثقة</p>
+    <div class="empty-msg hidden" id="noOffersMsg">
+      لا توجد عروض مطابقة لهذا التصنيف حالياً. اضغط على "الكل" لعرض جميع العقارات.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>دليل المنصورة العقاري</h4>
+        <p>منصة متخصصة في تحليل أسعار العقارات وتوفير الفرص السكنية والتجارية الموثوقة في المنصورة والدلتا.</p>
       </div>
-      <div class="stat-item">
-        <h4>2026</h4>
-        <p>تحديث يومي للأسعار</p>
+      <div>
+        <h4>أدلة المناطق</h4>
+        <a href="#prices">أسعار العقارات في حي الجامعة</a>
+        <a href="#prices">أسعار الشقق في توريل</a>
+        <a href="#prices">محلات للبيع في شارع قناة السويس</a>
+        <a href="#prices">عقارات طلخا</a>
       </div>
-      <div class="stat-item">
-        <h4>+15</h4>
-        <p>حي ومنطقة بالمنصورة</p>
+      <div>
+        <h4>تواصل مباشر</h4>
+        <a href="https://wa.me/201095263594" target="_blank">واتساب: 01095263594</a>
+        <p>المنصورة - الدقهلية، مصر</p>
       </div>
-    </section>
+    </div>
+    <div class="copy">
+      جميع الحقوق محفوظة © 2026 دليل المنصورة العقاري
+    </div>
+  </div>
+</footer>
 
-  </main>
+<script>
+  var selectedMode = 'all';
 
-  <!-- Bottom Navigation Bar -->
-  <nav class="bottom-nav">
-    <a href="#top" class="nav-item active">
-      <span>الرئيسية</span>
-    </a>
-    <a href="#calculator" class="nav-item">
-      <span>حاسبة التقييم</span>
-    </a>
-    <a href="#areas" class="nav-item">
-      <span>الأحياء</span>
-    </a>
-    <a href="https://wa.me/201095263594" target="_blank" class="nav-item">
-      <span>اتصل بنا</span>
-    </a>
-  </nav>
+  var catalogOffers = [
+    { title: 'مقر عيادة 90 متر - شارع جيهان', price: 2900000, priceText: '2,900,000 ج.م' },
+    { title: 'شقة 155 متر سوبر لوكس - توريل الجديدة', price: 3850000, priceText: '3,850,000 ج.م' },
+    { title: 'محل تجاري ناصية يصلح صيدلية - حي الجامعة', price: 4500000, priceText: 'يُحدد عند المعاينة' }
+  ];
 
-  <script
+  function calculatePrice() {
+    var basePrice = parseFloat(document.getElementById('area').value);
+    var typeMult = parseFloat(document.getElementById('type').value);
+    var finishMult = parseFloat(document.getElementById('finish').value);
+    var size = parseFloat(document.getElementById('size').value);
+
+    if (!size || size <= 0) {
+      alert('يرجى إدخال مساحة صحيحة بالمتر المربع');
+      return;
+    }
+
+    var total = Math.round(basePrice * typeMult * finishMult * size);
+    var formatted
